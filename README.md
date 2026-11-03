@@ -462,7 +462,7 @@ Tenho experiência sólida com monitoramento, segurança e conformidade em ambie
     title="Terraform"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/npm/js-devicon@2.7.4/icons/terraform/terraform-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/terraform.svg" 
     />
 <br/>
 <br/>
