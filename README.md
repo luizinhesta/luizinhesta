@@ -80,34 +80,6 @@ Tenho experiência sólida com monitoramento, segurança e conformidade em ambie
 
 ---
 
-## 📺 Últimos Vídeos no YouTube
-
-<!-- BEGIN YOUTUBE-CARDS -->
-
-<a href="https://www.youtube.com/watch?v=LAMsVNl4pwg&t=507s">
-  <img src="https://raw.githubusercontent.com/luizinhesta/luizinhesta/refs/heads/main/images/imagem(1).png" 
-       width="250px" />
-<a href="https://www.youtube.com/watch?v=uBxlQj4nvjg&t=303s">
-  <img src="https://raw.githubusercontent.com/luizinhesta/luizinhesta/refs/heads/main/images/imagem(4).png" 
-       width="250px" />
-<a href="https://www.youtube.com/watch?v=gBGADjKhYHc&t=634s">
-  <img src="https://raw.githubusercontent.com/luizinhesta/luizinhesta/refs/heads/main/images/imagem(6).png" 
-       width="250px" />
-<a href="https://www.youtube.com/watch?v=fKFzKyMTMPs">
-  <img src="https://github.com/luizinhesta/luizinhesta/blob/main/images/imagem%20(8).png?raw=true" 
-       width="250px" />
-<a href="https://www.youtube.com/watch?v=ICa1TEqJT70">
-  <img src="https://raw.githubusercontent.com/luizinhesta/luizinhesta/refs/heads/main/images/imagem(5).png" 
-       width="250px" />
-<a href="https://www.youtube.com/watch?v=ZkzzVgJWthw&t=558s">
-  <img src="https://github.com/luizinhesta/luizinhesta/blob/main/images/imagem%20(7).png?raw=true" 
-       width="250px" />
-</a>
-
-<!-- END YOUTUBE-CARDS -->
-
----
-
 ## 🏆 Conquistas & Certificações
 
 ### ☁️ AWS — Certificações
@@ -145,6 +117,34 @@ Tenho experiência sólida com monitoramento, segurança e conformidade em ambie
 [![Scrum Fundamentals](https://img.shields.io/badge/Scrum-Fundamentals-2C9AB7?style=for-the-badge)](https://www.scrumstudy.com/certification/verify?type=SFC&number=1069912)
 ![COBIT 5 Foundation](https://img.shields.io/badge/COBIT-5_Foundation-025E8C?style=for-the-badge)
 ![Microsoft 365 Administrator](https://img.shields.io/badge/Microsoft_365-Administrator-0078D4?style=for-the-badge)
+
+---
+
+## 📺 Últimos Vídeos no YouTube
+
+<!-- BEGIN YOUTUBE-CARDS -->
+
+<a href="https://www.youtube.com/watch?v=LAMsVNl4pwg&t=507s">
+  <img src="https://raw.githubusercontent.com/luizinhesta/luizinhesta/refs/heads/main/images/imagem(1).png" 
+       width="250px" />
+<a href="https://www.youtube.com/watch?v=uBxlQj4nvjg&t=303s">
+  <img src="https://raw.githubusercontent.com/luizinhesta/luizinhesta/refs/heads/main/images/imagem(4).png" 
+       width="250px" />
+<a href="https://www.youtube.com/watch?v=gBGADjKhYHc&t=634s">
+  <img src="https://raw.githubusercontent.com/luizinhesta/luizinhesta/refs/heads/main/images/imagem(6).png" 
+       width="250px" />
+<a href="https://www.youtube.com/watch?v=fKFzKyMTMPs">
+  <img src="https://github.com/luizinhesta/luizinhesta/blob/main/images/imagem%20(8).png?raw=true" 
+       width="250px" />
+<a href="https://www.youtube.com/watch?v=ICa1TEqJT70">
+  <img src="https://raw.githubusercontent.com/luizinhesta/luizinhesta/refs/heads/main/images/imagem(5).png" 
+       width="250px" />
+<a href="https://www.youtube.com/watch?v=ZkzzVgJWthw&t=558s">
+  <img src="https://github.com/luizinhesta/luizinhesta/blob/main/images/imagem%20(7).png?raw=true" 
+       width="250px" />
+</a>
+
+<!-- END YOUTUBE-CARDS -->
 
 ---
 
