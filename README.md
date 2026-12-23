@@ -112,10 +112,11 @@ Tenho experiência sólida com monitoramento, segurança e conformidade em ambie
 
 ### ☁️ AWS — Certificações
 
-[![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=for-the-badge)]([#](https://www.credly.com/badges/b8b24c9f-3460-4c30-88a6-2bd7d8d97004/public_url))
+[![AWS Certified Solutions Architect – Associate](https://img.shields.io/badge/AWS_Certified-Solutions_Architect_Associate-FF9900?style=for-the-badge)](https://www.credly.com/badges/39f6ab41-1aa1-4357-bb08-b12a30180b15)
+[![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=for-the-badge)](https://www.credly.com/badges/b8b24c9f-3460-4c30-88a6-2bd7d8d97004/public_url)
 [![AWS Cloud Quest - Generative AI Practitioner](https://img.shields.io/badge/AWS_Cloud_Quest-Generative_AI_Practitioner-FF9900?style=for-the-badge)](https://www.credly.com/badges/78f6cfb7-1177-46ca-8df9-e6a9fed16a80/public_url)
 [![AWS Cloud Quest - Cloud Practitioner](https://img.shields.io/badge/AWS_Cloud_Quest-Cloud_Practitioner-FF9900?style=for-the-badge)](https://www.credly.com/badges/10fdc890-6140-4bbd-912f-134249f0d568/linked_in?t=t5e1bi)
-[![AWS Cloud Quest - Networking](https://img.shields.io/badge/AWS_Cloud_Quest-Networking-FF9900?style=for-the-badge)]([#](https://www.credly.com/badges/c4aaa594-d4c6-489e-a3dd-777aabd1a0b2))
+[![AWS Cloud Quest - Networking](https://img.shields.io/badge/AWS_Cloud_Quest-Networking-FF9900?style=for-the-badge)](https://www.credly.com/badges/c4aaa594-d4c6-489e-a3dd-777aabd1a0b2)
 
 ### 🎓 AWS Academy e Treinamentos
 
